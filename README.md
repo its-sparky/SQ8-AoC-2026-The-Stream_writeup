@@ -785,4 +785,4 @@ openssl enc -d -aes-256-cbc -K "$KEY" -iv "$IV" -in town_ledger.txt.enc -out tow
 
 ---
 
-**Series navigation:** [← SQ7: Peak 404](https://github.com/its-sparky/SQ7-AoC-2026-Peak404_writeup)
+**Series navigation:** [← SQ7: Peak 404](https://github.com/its-sparky/SQ7-AoC-2026-Peak404_writeup) · [SQ9 →](https://github.com/its-sparky/SQ9-AoC-2026-Dashing-Through-the-CANmas_writeup)
