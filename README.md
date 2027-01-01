@@ -1,6 +1,6 @@
 # TryHackMe — Side Quest 8 — CYPHER CREEK • OPEN ALL NIGHT — “The Stream”
 
-> **Private writeup. Not for publication before around New Year.** Flags, credentials and instance identifiers are redacted.
+> Part of the Advent of Cyber 2026 Sidequest writeup series by Spark.Cakes. Flags, credentials and instance identifiers are redacted.
 
 
 | | |
